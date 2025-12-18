@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Macro Pad UI</title>
+  <link rel="stylesheet" href="/macro_pad/web/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Macro Pad — Live UI</h1>
+  </header>
+  <main>
+    <section id="display-section" class="section">
+        <div id="selectandRemoveDisplay" style="grid-column: span 4;">
+            <button id="removeDisplay" class="remove">Remove Selected Display</button>
+            <button id="addMoreDisplay" class="add">Add More Display</button>
+        </div>
+        <div id="displays" class="grid"></div>
+        <!-- <div class="displayTemplate" id="displayTemplate">
+            <h2 class="dispTitle">Display #</h2>
+            <img id="dispImage" class="dispImage" src="" alt="Display Image" />
+            <div id="addImage" class="addImage">
+                <input class="imageInput" type="file" id="imageInput" accept="image/*" />
+                <button id="uploadImage">Upload Image</button>
+            </div>
+        </div> -->
+    </section>
+        
+
+
+    <section id="keypad" class="section">
+        <div id="selectandRemoveKeyBinds" style="grid-column: span 4;">
+            <button id="removeKeyBinds" class="remove">Remove Selected Keybinds</button>
+            <button id="addMoreKeyBinds" class="add">Add More Keybinds</button>
+        </div>
+        <div id="keybinds" class="grid"></div>
+        <!-- Keybinds will be dynamically added here -->
+         
+    </section>
+    <section id="rotaryEncoders" class="section">
+        <!-- Rotary encoders will be dynamically added here -->
+    </section>
+    <section id="sliders" class="section">
+        <!-- Sliders will be dynamically added here -->
+    </section>
+    <section id="potentiometer" class="section">
+        <!-- Potentiometer will be dynamically added here -->
+    </section>
+    <section id="joystick" class="section">
+        <!-- Joystick will be dynamically added here -->
+    </section>
+
+    <aside id="controls">
+      <h2>Selected Display</h2>
+      <div id="selected">None</div>
+      <input id="dispText" placeholder="Text to display (UTF-8)" />
+      <button id="sendDisp">Send to Display</button>
+
+      <h2>Event Log</h2>
+      <div id="log" class="log"></div>
+    </aside>
+  </main>
+  <script src="/macro_pad/web/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+body { 
+    font-family: system-ui, -apple-system, Roboto, Arial; 
+    margin: 0; 
+    padding: 0; 
+    background: #cecece;
+    color: #303030;
+}
+header { background: #0f1724; color: #fff; padding: 12px 20px; }
+main { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px; 
+    padding: 16px; 
+}
+.grid { display: grid; grid-template-columns: repeat(4, 20vw); gap: 12px; flex: 1; }
+.section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    width: 100%;
+
+}
+.displayTemplate { 
+    background: #111827; 
+    color: #fff; 
+    border-radius: 6px; 
+    padding: 8px; 
+    cursor: pointer; 
+    height: auto; 
+    display:flex; 
+    flex-direction:column; 
+    justify-content:space-around; 
+    align-items:center; 
+}
+#displays {
+    gap: 12px; 
+    justify-content: center; 
+    width: 100%;
+}
+.dispTitle { opacity: 0.6; font-size:12px; }
+.dispContent { font-size: 20px; margin-top: 6px; }
+.dispImage { width: 18vw; height: 18vw; object-fit: contain; border: 1px solid #444; border-radius:4px; background:#222; }
+.addImage { 
+    margin-top: 8px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 4px; 
+}
+.imageInput {
+    width: 80%; 
+    background: #222; 
+    border: 1px solid #444;
+    height: fit-content;
+    
+
+}
+#uploadImage {
+    padding: 6px 12px; 
+    background: #2563eb; 
+    color: #fff; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+#controls { width: 320px; }
+.log { height: 400px; overflow:auto; background:#f3f4f6; padding:8px; border-radius:6px; }
+#sendDisp { margin-top: 8px; }
+
+.remove {
+    margin-top: 8px; 
+    background: #dc2626; 
+    color: #fff; 
+    border: none; 
+    padding: 6px 12px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+.add {
+    margin-top: 8px; 
+    background: #16a34a; 
+    color: #fff; 
+    border: none; 
+    padding: 6px 12px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+#keybinds {
+    gap: 12px; 
+    justify-content: center; 
+    width: 100%;
+}
+
+.keybindTemplate { 
+    background: #111827; 
+    color: #fff; 
+    border-radius: 6px; 
+    padding: 8px; 
+    cursor: pointer; 
+    height: auto; 
+    display:flex; 
+    flex-direction:column; 
+    justify-content:space-around; 
+    align-items:center; 
+}

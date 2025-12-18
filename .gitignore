@@ -1,0 +1,5 @@
+/macro_pad/web/images/*
+/macro_pad/web/keybinds/*
+/macro_pad/web/logs/*
+/macro_pad/server/__pycache__/*
+/.vscode/
